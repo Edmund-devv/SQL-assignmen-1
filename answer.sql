@@ -1,0 +1,2 @@
+CREATE DATABSE salesDb;
+DROP DATABASE demo;
